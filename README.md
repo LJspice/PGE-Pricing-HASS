@@ -17,6 +17,7 @@ A custom integration for Home Assistant that provides the current pricing period
 - Dynamically updates the `cost_per_kwh` attribute based on the time, day of the week, and holidays.
 - Correctly accounts for PGE-recognized holidays and their observed weekend shift rules.
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 1. Open Home Assistant.
@@ -24,6 +25,7 @@ A custom integration for Home Assistant that provides the current pricing period
 3. Search for `Portland General Electric Time-of-Day Price`.
 4. Click `Install`.
 5. Restart Home Assistant.
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
